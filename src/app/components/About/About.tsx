@@ -16,11 +16,12 @@ const About = () => (
       </h2>
       <div className="mt-4 space-y-4 text-lg leading-relaxed text-zinc-600">
         <p>
-          This is Bipan Chhetri. I am an innovative and dedicated JavaScript
-          developer with 3 years of hands-on experience in the dynamic realm of
-          web development. Specializing in crafting immersive and responsive
-          user interfaces using React, while also possessing proficiency in
-          backend technologies such as Node.js and AWS services.
+          I am Bipan Chhetri, an innovative and dedicated Full Stack Developer
+          with over 5 years of professional experience in software development.
+          I specialize in building modern, scalable, and responsive web
+          applications using JavaScript technologies, with strong expertise in
+          React.js and hands-on experience in backend development with Node.js
+          and AWS services.
         </p>
         <p>
           My journey in software engineering has seen me contribute to diverse
